@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/PartsHub.Catalog.Api/PartsHub.Catalog.Api.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/PartsHub.Catalog.Tests/PartsHub.Catalog.Tests.csproj" />
+  </Folder>
+</Solution>
